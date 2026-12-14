@@ -1,0 +1,101 @@
+# 360 Business Consultants — Full Context
+
+360 Business Consultants (also written 360BC) is a creative technology and business consultancy based in Islamabad, Pakistan. The company works with startups, established SMEs and corporate teams across Pakistan, the United Kingdom, the UAE and South Asia.
+
+Tagline: Your Business. Our Solutions. One Vision.
+
+Website: https://360bcon.com
+Email: 360bconsultants@gmail.com
+Phone and WhatsApp: +92 331 5071714
+Founder: Syed Sarim
+Team lead: Zain Butt
+Full street address: not yet published; the company operates from Islamabad, Pakistan.
+
+## Positioning
+
+360 Business Consultants combines strategy, design, web development, AI automation, software engineering and digital marketing in one team. The purpose is to avoid fragmented vendors: a website, campaigns, tracking and internal systems should be planned together and pointed at the same commercial goal.
+
+The company describes its approach as a complete view of the business, with one accountable team. It does not claim guaranteed search rankings, advertising results or lead volumes.
+
+## Services
+
+### Website Development
+Custom, responsive marketing websites and content-managed builds. Work includes discovery, sitemap, design, development, SEO foundations, analytics, testing, launch and handover. Suitable for businesses that need a credible, fast site with a clear enquiry path.
+
+### AI Agents & Automation
+Customer-facing and internal AI agents, especially on WhatsApp. Typical uses include answering common questions, qualifying leads, booking appointments, order updates and internal knowledge search. Deployments are grounded in approved business information, with human handoff and logging. The official WhatsApp Business API is used for professional automation.
+
+### Custom Software Development
+Web applications, customer and staff portals, dashboards, internal tools and integrations with existing systems. Scoped in phases with defined outputs and review points.
+
+### E-commerce (within Website Development)
+Online stores with catalogue management, cart and checkout, payment gateway integration, delivery rules, order notifications and conversion optimisation. Can be built as a standalone store or integrated with existing operations.
+
+### SEO Services
+Technical audits, on-page improvements, content strategy, local SEO, structured data and measurement. The company is explicit that rankings and traffic cannot be guaranteed and depends on competition and market conditions.
+
+### Google Ads Management
+Search, display and performance campaigns, keyword research, ad copy, landing page recommendations, conversion tracking and reporting. Advertising spend is paid directly to the platform; management is separate.
+
+### Social Media Marketing
+Content planning, creative production, community management and paid social campaigns. Designed to support a coherent brand and enquiry journey rather than isolated posts.
+
+### Branding & Design
+Brand identity, visual systems, typography, design direction and brand-led website design. Intended for businesses whose current presentation no longer matches the quality of their work.
+
+### Business Consulting
+Digital strategy, process review, technology selection and growth planning, especially where multiple workstreams need to be sequenced and owned.
+
+## Industries served
+
+Corporate businesses; e-commerce and retail; restaurants and cafes; real estate; healthcare and clinics; education; hotels and hospitality; interior design; manufacturing and export; SaaS and startups.
+
+## Locations
+
+City pages exist for Islamabad, Rawalpindi, Lahore and Karachi. Delivery is remote-first with scheduled calls, shared documents and staging sites. In-person meetings can be arranged for Islamabad and Rawalpindi projects where useful. International clients in the UK and UAE are served across time zones.
+
+## Pricing
+
+- Starter: from PKR 70,000+, one-time build. Focused site of up to five core pages, custom responsive design, contact form and WhatsApp, SEO foundations, analytics, training and 30 days of post-launch support.
+- Premium: quoted by scope. Larger site, CMS, advanced SEO and schema, e-commerce or booking where needed, CRM/email/payment integrations, conversion tracking and three months of launch support.
+- Enterprise: quoted by scope. Custom software, AI automation, portals, mobile applications, multi-location architecture and ongoing support.
+
+Hosting, domains, advertising spend and third-party software are normally paid directly to providers. Every proposal is based on a written scope.
+
+## Process
+
+1. Discovery — understand the business, customers, problem and constraints.
+2. Strategy and scope — define the plan, pages, features, timeline and responsibilities.
+3. Design — create the visual direction and key page layouts for review.
+4. Build and test — develop, integrate, test across devices and prepare tracking.
+5. Launch and grow — deploy, train the team, monitor and plan improvements.
+
+## Content and claims policy
+
+The website deliberately avoids invented clients, testimonials, ratings, statistics, addresses and portfolio work. Portfolio case studies are being prepared with client permission. No performance figures are published because they cannot yet be verified for public use.
+
+The company does not guarantee rankings, traffic, leads or revenue. It commits to a clear process, honest reporting and recommendations based on evidence.
+
+## Contact routes
+
+- Project enquiry form: https://360bcon.com/contact/
+- Email: 360bconsultants@gmail.com
+- WhatsApp: https://wa.me/923315071714
+- Phone: +92 331 5071714
+
+## Key pages
+
+- https://360bcon.com/
+- https://360bcon.com/about/
+- https://360bcon.com/services/
+- https://360bcon.com/industries/
+- https://360bcon.com/locations/
+- https://360bcon.com/pricing/
+- https://360bcon.com/portfolio/
+- https://360bcon.com/blog/
+- https://360bcon.com/contact/
+- https://360bcon.com/careers/
+- https://360bcon.com/faq/
+- https://360bcon.com/privacy-policy/
+- https://360bcon.com/terms/
+- https://360bcon.com/cookie-policy/

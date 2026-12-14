@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="118" fill="#0E2748"/>
+  <circle cx="256" cy="256" r="168" fill="none" stroke="#AD8959" stroke-width="5" stroke-opacity="0.8"/>
+  <circle cx="256" cy="256" r="196" fill="none" stroke="#AD8959" stroke-width="3" stroke-opacity="0.35" stroke-dasharray="4 16"/>
+  <ellipse cx="256" cy="256" rx="190" ry="74" fill="none" stroke="#AD8959" stroke-width="7" transform="rotate(-30 256 256)"/>
+  <ellipse cx="256" cy="256" rx="190" ry="74" fill="none" stroke="#C8AD86" stroke-width="5" stroke-opacity="0.55" transform="rotate(30 256 256)"/>
+  <text x="256" y="296" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="118" font-weight="700" letter-spacing="-5" fill="#FAF7F0">360</text>
+  <text x="256" y="346" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing="6" fill="#C8AD86">BUSINESS</text>
+</svg>
